@@ -362,7 +362,7 @@ section.hero > h1 > .eiffel_tower::before
 
 @media (max-width: 675px)
 {
-    section.hero > h1 > .eiffel_tower
+    section.hero > h1 > .eiffel_tower::before
     {
         display: none;
     }
