@@ -544,6 +544,11 @@ section.gallery > .images_container > .column > img
     user-select: none;
 }
 
+section.gallery > .images_container > .column > img.mobile_only
+{
+    display: none;
+}
+
 section.gallery > .images_container > .column.sticky
 {
     position: sticky;
@@ -564,6 +569,24 @@ section.gallery > .images_container > .column.sticky > div
     background-color: var(--dark);
     color: var(--cream);
     font-size: 16px;
+}
+
+@media (max-width: 720px)
+{
+    section.gallery > .images_container
+    {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    section.gallery > .images_container > .column:nth-child(3)
+    {
+        display: none;
+    }
+
+    section.gallery > .images_container > .column > img.mobile_only
+    {
+        display: block;
+    }
 }
 
 section.contact
